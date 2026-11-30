@@ -1,0 +1,15 @@
+{"ts": "2026-11-21 19:59:13", "command": "fetch", "days": 90, "accounts": 4, "new": 479, "total": 479, "seconds": 733.1}
+{"ts": "2026-11-21 20:10:35", "command": "categorize", "model": "qwen3:4b", "transactions": 479, "new": 479, "unique_merchants": 122, "correction": 0, "cache": 0, "llm": 100, "fallback": 22, "low_confidence": 63, "seconds": 672.0, "llm_calls": 122, "llm_seconds": 669.8, "prompt_tokens": 104470, "output_tokens": 5323}
+{"ts": "2026-11-21 20:10:46", "command": "report", "month": "2026-11", "total_uah": 57188, "public": false, "seconds": 0.33}
+{"ts": "2026-11-21 20:13:25", "command": "categorize", "model": "qwen3:4b", "transactions": 479, "new": 58, "unique_merchants": 22, "correction": 0, "cache": 0, "llm": 22, "fallback": 0, "low_confidence": 5, "seconds": 123.7, "llm_calls": 22, "llm_seconds": 121.6, "prompt_tokens": 19050, "output_tokens": 992}
+{"ts": "2026-11-21 20:25:02", "command": "categorize", "model": "qwen3:4b", "transactions": 479, "new": 479, "unique_merchants": 122, "correction": 0, "cache": 0, "llm": 122, "fallback": 0, "low_confidence": 9, "seconds": 679.0, "llm_calls": 122, "llm_seconds": 676.8, "prompt_tokens": 127040, "output_tokens": 5430}
+{"ts": "2026-11-21 20:25:09", "command": "report", "month": "2026-11", "total_uah": 27574, "public": false, "seconds": 0.2}
+{"ts": "2026-11-30 21:57:12", "command": "report", "month": "2026-11", "total_uah": 27574, "public": false, "seconds": 0.34}
+{"ts": "2026-11-30 21:59:52", "command": "report", "month": "2026-11", "total_uah": 27574, "public": false, "seconds": 0.34}
+{"ts": "2026-11-30 22:12:06", "command": "report", "month": "2026-11", "total_uah": 27574, "public": true, "seconds": 0.34}
+{"ts": "2026-11-30 22:18:17", "command": "report", "month": "2026-11", "total_uah": 27574, "public": true, "seconds": 0.34}
+{"ts": "2026-11-30 22:46:32", "command": "categorize", "model": "qwen3:4b", "transactions": 479, "new": 0, "unique_merchants": 0, "correction": 0, "cache": 0, "llm": 0, "fallback": 0, "low_confidence": 9, "seconds": 0.0, "llm_calls": 0, "llm_seconds": 0.0, "prompt_tokens": 0, "output_tokens": 0}
+{"ts": "2026-11-30 22:46:33", "command": "fetch", "days": 12, "accounts": 4, "new": 32, "total": 511, "seconds": 244.9}
+{"ts": "2026-11-30 22:46:34", "command": "report", "month": "2026-11", "total_uah": 27574, "public": true, "seconds": 0.43}
+{"ts": "2026-11-30 22:56:01", "command": "categorize", "model": "qwen3:4b", "transactions": 511, "new": 16, "unique_merchants": 10, "correction": 0, "cache": 16, "llm": 10, "fallback": 0, "low_confidence": 13, "seconds": 196.4, "llm_calls": 10, "llm_seconds": 194.3, "prompt_tokens": 10414, "output_tokens": 455}
+{"ts": "2026-11-30 22:56:28", "command": "report", "month": "2026-11", "total_uah": 32053, "public": true, "seconds": 0.35}

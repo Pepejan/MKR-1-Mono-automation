@@ -1,0 +1,7 @@
+# Особисті банківські дані та токен — ніколи не комітити
+solution/.env
+solution/data/
+# Локальне оточення
+solution/.venv/
+solution/.idea/
+__pycache__/
